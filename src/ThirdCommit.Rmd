@@ -1,0 +1,26 @@
+---
+title: "Third Commit"
+author: "Lola Wall"
+date: "2025-12-05"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+my.matrix <- matrix(rep(NA, 10*5), nrow = 10, ncol = 5)
+
+for(row in 1:nrow(my.matrix)){
+  for(col in 1:ncol(my.matrix)){
+    my.matrix[row,col]<-row*col
+  }
+}
+
+my.matrix
+
+
+FINAL
+```
+
+```
+
